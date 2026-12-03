@@ -61,6 +61,8 @@ export default ({ mode }) => ({
         bs: {
           port: 8080,
           proxy: 'localhost:8888',
+          // Same host as vite, so that the printed external URL is reachable
+          host: (ips.en0 ?? [])[0],
           notify: false,
           codeSync: true,
           ghostMode: false
